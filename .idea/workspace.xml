@@ -5,8 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ba21c832-fea7-400f-bc94-4498470e8eb4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/labo9/Opdracht Airbus/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/labo9/Opdracht positioneren van images/Styles/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo10/Beginsituatie Bootstrap 5/images/cat.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo10/Beginsituatie Bootstrap 5/images/cat1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo10/Beginsituatie Bootstrap 5/images/cat2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo10/Beginsituatie Bootstrap 5/images/cat3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo10/Beginsituatie Bootstrap 5/images/cat4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo10/Beginsituatie Bootstrap 5/oefening2.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo10/mijn picasso/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo10/personal homepage/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo10/personal homepage/style (1).css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -17,8 +24,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="CSS File" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -31,61 +38,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000192100172582" />
-      <entry key="S60" value="1.0179582074136715" />
-      <entry key="M2" value="1.6514485462676702" />
-      <entry key="M5" value="10.33810782901481" />
-      <entry key="M10" value="36.88605587851305" />
-      <entry key="M15" value="64.93715478872969" />
-      <entry key="M30" value="136.31935963184313" />
-      <entry key="H1" value="262.88233608550115" />
-      <entry key="H2" value="478.33735302881973" />
-      <entry key="H4" value="732.5749174592856" />
-      <entry key="D1" value="1322.8257956142559" />
-      <entry key="W1" value="1640.2297853946584" />
+      <entry key="MS100" value="1.0000000022616142" />
+      <entry key="MS500" value="1.018659256595942" />
+      <entry key="S2" value="1.4319173473811604" />
+      <entry key="S5" value="2.4531094662336286" />
+      <entry key="S10" value="3.9301312943465385" />
+      <entry key="S30" value="6.865434285116641" />
+      <entry key="S60" value="8.423168894180778" />
+      <entry key="M2" value="9.530015948599411" />
+      <entry key="M5" value="10.498922941560991" />
+      <entry key="M10" value="12.196901151431891" />
+      <entry key="M15" value="17.47033618035392" />
+      <entry key="M30" value="53.123602235981345" />
+      <entry key="H1" value="156.78702477805126" />
+      <entry key="H2" value="367.6990499230969" />
+      <entry key="H4" value="645.9116284225152" />
+      <entry key="D1" value="1310.806272931413" />
+      <entry key="W1" value="1656.96490821619" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="6.436163117059183E-178" />
-      <entry key="S5" value="1.3287731196961111E-71" />
-      <entry key="S10" value="3.645957432203052E-36" />
-      <entry key="S30" value="1.6287837036145482E-12" />
-      <entry key="S60" value="1.5412945722838917E-6" />
-      <entry key="M2" value="0.0017127832214877616" />
-      <entry key="M5" value="0.1651226390870248" />
-      <entry key="M10" value="1.096937929764526" />
-      <entry key="M15" value="2.3389885912828" />
-      <entry key="M30" value="6.239856410154159" />
-      <entry key="H1" value="14.453210045413178" />
-      <entry key="H2" value="28.46906980238205" />
-      <entry key="H4" value="44.202744625826554" />
-      <entry key="D1" value="69.25208347682458" />
-      <entry key="W1" value="76.57470586372754" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.1789642248830701E-168" />
+      <entry key="S10" value="1.0858011903120519E-84" />
+      <entry key="S30" value="1.0278193063813721E-28" />
+      <entry key="S60" value="1.0138142400777806E-14" />
+      <entry key="M2" value="1.0069645070189232E-7" />
+      <entry key="M5" value="0.0016664965162652699" />
+      <entry key="M10" value="0.06359133284426668" />
+      <entry key="M15" value="0.2982730736470046" />
+      <entry key="M30" value="2.0801663597272624" />
+      <entry key="H1" value="8.213539227716911" />
+      <entry key="H2" value="21.44813939803418" />
+      <entry key="H4" value="38.55133291933241" />
+      <entry key="D1" value="68.41058490262017" />
+      <entry key="W1" value="77.28083222842942" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.017337023001060076" />
-      <entry key="MS500" value="0.4444213405832851" />
-      <entry key="S2" value="0.8164859695950686" />
-      <entry key="S5" value="0.9221031179126312" />
-      <entry key="S10" value="0.9602620048260949" />
-      <entry key="S30" value="0.9865931223479018" />
-      <entry key="S60" value="1.0109770950011423" />
-      <entry key="M2" value="1.6459536618892683" />
-      <entry key="M5" value="10.483165000367176" />
-      <entry key="M10" value="37.946702459024095" />
-      <entry key="M15" value="67.23251599265035" />
-      <entry key="M30" value="142.51134568678373" />
-      <entry key="H1" value="277.2885391325587" />
-      <entry key="H2" value="506.7654403097875" />
-      <entry key="H4" value="776.747952508003" />
-      <entry key="D1" value="1392.0701578633714" />
-      <entry key="W1" value="1716.8032222280635" />
+      <entry key="MS100" value="0.03928166854732068" />
+      <entry key="MS500" value="0.5376841406361049" />
+      <entry key="S2" value="1.25589505542032" />
+      <entry key="S5" value="2.357481305807336" />
+      <entry key="S10" value="3.8574970672335085" />
+      <entry key="S30" value="6.814856549213504" />
+      <entry key="S60" value="8.390049241409463" />
+      <entry key="M2" value="9.510826623455245" />
+      <entry key="M5" value="10.49212892783313" />
+      <entry key="M10" value="12.254930955465813" />
+      <entry key="M15" value="17.76140642610988" />
+      <entry key="M30" value="55.18756460658336" />
+      <entry key="H1" value="164.97377776094487" />
+      <entry key="H2" value="389.116221438787" />
+      <entry key="H4" value="684.4369776663453" />
+      <entry key="D1" value="1379.2092193096578" />
+      <entry key="W1" value="1734.2444588021895" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -97,46 +104,46 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/harmd/Documents/GitHub/webdevelopment/Labo7/opdracht persoonlijke homepagina&quot;,
-    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/harmd/Documents/GitHub/webdevelopment/labo1/src/main.js&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/harmd/Documents/GitHub/webdevelopment/labo10/personal homepage",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/harmd/Documents/GitHub/webdevelopment/labo1/src/main.js",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo10\personal homepage" />
+      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo10\Beginsituatie Bootstrap 5" />
+      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo10\Beginsituatie Bootstrap 5\images" />
       <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\Labo7\opdracht persoonlijke homepagina" />
       <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\Labo6\opdracht 6\afbeeldingen" />
-      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo4\images" />
-      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo3" />
-      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo3\opdracht 2,11" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo10\personal homepage" />
+      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo10\mijn picasso" />
+      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo10" />
       <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo9" />
       <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo8\cocktail bar" />
-      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\labo8\Lorem Ipsum opdracht" />
-      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\Labo7\nature blog" />
-      <recent name="C:\Users\harmd\Documents\GitHub\webdevelopment\Labo7\images" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -170,6 +177,8 @@
       <workItem from="1794575055592" duration="5708000" />
       <workItem from="1795180301153" duration="3746000" />
       <workItem from="1795785450124" duration="2308000" />
+      <workItem from="1796119707066" duration="9000" />
+      <workItem from="1796389827310" duration="3447000" />
     </task>
     <task id="LOCAL-00001" summary="ea">
       <option name="closed" value="true" />

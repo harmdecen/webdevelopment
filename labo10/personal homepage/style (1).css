@@ -1,0 +1,57 @@
+/* =========================================
+   Simpele CSS voor Minecraft Personal Page
+   ========================================= */
+
+/* NOTITIE: Basisinstellingen */
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    color: #222;
+}
+
+/* NOTITIE: Hero sectie met groene Minecraft-achtige kleur */
+.hero {
+    background-color: #3a7d44; /* Minecraft gras-groen */
+    padding-top: 4rem !important;
+    padding-bottom: 4rem !important;
+}
+
+/* NOTITIE: Zorgt dat afbeeldingen netjes afgerond zijn */
+.rounded {
+    border-radius: 0.5rem;
+}
+
+/* NOTITIE: Kaarten krijgen een lichte schaduw */
+.card {
+    border: none;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* NOTITIE: Responsive afbeeldingen in de kaarten
+   img-fluid (van Bootstrap) zorgt al voor max-width: 100%.
+   Hier geven we de afbeeldingen een vaste hoogte zodat
+   alle kaarten even hoog blijven. */
+.card-img-top {
+    height: 200px;
+    object-fit: cover; /* cropt de foto netjes */
+}
+
+/* NOTITIE: Op hele kleine schermen iets lagere afbeeldingen */
+@media (max-width: 576px) {
+    .card-img-top {
+        height: 160px;
+    }
+}
+
+/* NOTITIE: Links in de navbar iets lichter maken */
+.navbar-dark .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.navbar-dark .nav-link:hover {
+    color: #fff;
+}
