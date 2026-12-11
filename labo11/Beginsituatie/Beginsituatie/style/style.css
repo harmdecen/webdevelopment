@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 16px;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Standaard: 3x3 matrix, middelste kolom dubbel zo breed */
+body > div {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 16px;
+}
+
+body > div > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 110px;
+    color: #ffffff;
+    font-size: 2.5rem;
+}
+
+/* Kleuren per blok */
+.item-1 {
+    background-color: #3b5998;
+}
+.item-2 {
+    background-color: #2a9d8f;
+}
+.item-3 {
+    background-color: #2b8a6e;
+}
+.item-4 {
+    background-color: #6a3d8a;
+}
+.item-5 {
+    background-color: #d96b27;
+}
+.item-6 {
+    background-color: #4a6fa5;
+}
+.item-7 {
+    background-color: #d63c3c;
+}
+.item-8 {
+    background-color: #689f38;
+}
+.item-9 {
+    background-color: #42679c;
+}
+
+/* Schermen kleiner dan 760px */
+@media (max-width: 759.98px) {
+    body > div {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    /* Patroon uit de afbeelding: 9, 2 / 4, 5 / 7, 8 / 3 (over beide kolommen) */
+    .item-9 { order: 1; }
+    .item-2 { order: 2; }
+    .item-4 { order: 3; }
+    .item-5 { order: 4; }
+    .item-7 { order: 5; }
+    .item-8 { order: 6; }
+
+    .item-3 {
+        order: 7;
+        grid-column: 1 / -1;
+    }
+
+    /* Indien 1 en 6 niet zichtbaar mogen zijn op klein scherm: */
+    .item-1,
+    .item-6 {
+        order: 8;
+    }
+}
